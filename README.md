@@ -35,6 +35,8 @@ In the earlier representation comparison, fingerprint-to-PCA64 and fingerprint-t
 
 The reported metrics measure agreement with GNINA on a sample of top-ranked archived DRD4 poses. Performance on the full screening library and on experimental DRD4 binding measurements remains to be evaluated.
 
+**IT IS STILL ON WORK. DATA NEEDS TO BE TESTED**
+
 ## References
 
 - Lyu et al. (2019), [*Ultra-large library docking for discovering new chemotypes*](https://doi.org/10.1038/s41586-019-0917-9).
